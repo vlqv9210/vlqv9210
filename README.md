@@ -35,13 +35,11 @@ I enjoy connecting the technical side of data with the business questions behind
 
 End-to-end retail analytics spanning data engineering, revenue growth, customer segmentation, cohort retention, market basket analysis, econometrics and 90-day purchase inactivity prediction.
 
-| 📦 Original records | 💷 Historical net sales | ✅ Quality tests | 📊 Dashboards |
+|  Original records |  Historical net sales |  Quality tests |  Dashboards |
 | :---: | :---: | :---: | :---: |
 | **1,067,371** | **£18.98M** | **19/19** | **2** |
 
 Built a PostgreSQL star schema and reconciled 22,523 cross-sheet overlapping records. Evaluated predictive models against a recency-only baseline and translated findings into an Excel retention campaign scenario model and executive reports.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-7357A6?style=flat-square)
 
 ### 📈 Equity Performance & Market Risk Analytics
 
@@ -49,13 +47,12 @@ Built a PostgreSQL star schema and reconciled 22,523 cross-sheet overlapping rec
 
 Independent financial analytics project covering historical market performance, CAPM, robust regression inference, risk-adjusted metrics and rolling beta analysis.
 
-| 🗓️ Historical coverage | 🔢 Security-month observations | 🏦 Securities including benchmark |
+|  Historical coverage |  Security-month observations |  Securities including benchmark |
 | :---: | :---: | :---: |
 | **10 years** | **600** | **5** |
 
 Developed a reproducible pipeline using Python, SQL and R, with a local Tableau executive dashboard. The public repository contains source code and methodology; financial data and generated results remain local.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Econometrics](https://img.shields.io/badge/Econometrics-15967D?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
 
 ### 🧩 Other Selected Work
 
