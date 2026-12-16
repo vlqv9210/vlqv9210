@@ -32,8 +32,6 @@ I enjoy connecting the technical side of data with the business questions behind
 ### 🛍️ Retail Revenue & Customer Growth Intelligence
 
 [![Repository](https://img.shields.io/badge/View_repository-102D49?style=flat-square&logo=github&logoColor=white)](https://github.com/vlqv9210/retail-customer-intelligence)
-[![Tableau](https://img.shields.io/badge/Interactive_dashboards-15967D?style=flat-square)](https://public.tableau.com/app/profile/vy.vuong/viz/RetailRevenueCustomerGrowthIntelligence/ExecutiveRetailPerformance)
-[![Executive report](https://img.shields.io/badge/Executive_report-PDF-B84C55?style=flat-square)](https://github.com/vlqv9210/retail-customer-intelligence/blob/main/reports/Retail_Executive_Report.pdf)
 
 End-to-end retail analytics spanning data engineering, revenue growth, customer segmentation, cohort retention, market basket analysis, econometrics and 90-day purchase inactivity prediction.
 
